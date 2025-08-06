@@ -1,0 +1,230 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACK Valley View School</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #333;
+    }
+
+    header {
+      background-color: #004080;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      background-color: #003366;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    #projects h2, #apply h2, #about h2, #contact h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .project-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .project {
+      max-width: 300px;
+      text-align: center;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .project p {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #f1f1f1;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    form button {
+      background-color: #004080;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #003366;
+    }
+
+    footer {
+      background-color: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ACK Valley View School</h1>
+    <p>committed to excellence</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#apply">Apply</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+  <h2>About Us</h2>
+  <p>
+    At <strong>ACK Valley View School</strong>, we believe that education is more than academics — it is the nurturing of the heart, mind, and spirit. As a church-based institution rooted in the values of the Anglican Church of Kenya (ACK), we provide a Christ-centered environment where every child is guided to grow in wisdom, integrity, and purpose.
+  </p>
+
+  <p>
+    Our mission is to develop confident, disciplined, and morally upright learners through a holistic approach to education. We blend the national curriculum with spiritual teachings, character formation, and co-curricular activities that empower children to thrive academically and ethically.
+  </p>
+
+  <p>
+    Located in a serene and secure environment along Kenyatta Road, our school offers modern learning facilities, dedicated Christian educators, and a caring community where each child is valued and inspired to reach their God-given potential.
+  </p>
+
+  <p>
+    At ACK Valley View School, we don’t just teach — we lead by example, guiding the next generation to become responsible citizens, faithful believers, and visionary leaders.
+  </p>
+</section>
+
+
+  <section id="projects">
+    <h2>Our Projects</h2>
+    <div class="project-gallery">
+      <div class="project">
+        <img src="images/IMG-20250806-WA0004.jpg" alt="Graduation ceremony">
+        <p>Graduation Ceremony</p>
+      </div>
+      <div class="project">
+        <img src="images/IMG-20250806-WA0006.jpg" alt="Students preparing vegetables">
+        <p>Cooking Class – Vegetable Prep</p>
+      </div>
+      <div class="project">
+        <img src="images/IMG-20250806-WA0009.jpg" alt="Students cooking">
+        <p>Cooking Class – Kitchen Skills</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+  <h2>Our Achievements</h2>
+  <div class="achievement-gallery">
+    <div class="achievement">
+      <img src="images/achievement1.jpg" alt="Best Performing School Award">
+      <p>Best Performing School Award</p>
+    </div>
+    <div class="achievement">
+      <img src="images/achievement2.jpg" alt="Science Fair Winners">
+      <p>Science Fair Champions</p>
+    </div>
+    <div class="achievement">
+      <img src="images/achievement3.jpg" alt="Music Festival Trophy">
+      <p>Music Festival Trophy</p>
+    </div>
+    <div class="achievement">
+      <img src="images/achievement4.jpg" alt="Community Outreach Program">
+      <p>Community Outreach Program</p>
+    </div>
+  </div>
+</section>
+
+  <section id="apply">
+    <h2>Apply for Admission</h2>
+    <p style="text-align:center;">Fill out the form below to apply for your child’s admission.</p>
+    <form name="admission" method="POST" data-netlify="true">
+      <input type="text" name="child_name" placeholder="Child's Full Name" required />
+      <input type="text" name="parent_name" placeholder="Parent/Guardian Name" required />
+      <input type="email" name="email" placeholder="Parent/Guardian Email" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <select name="grade" required>
+        <option value="">Select Grade</option>
+        <option value="Play Group">Play Group</option>
+        <option value="PP1">PP1</option>
+        <option value="PP2">PP2</option>
+        <option value="Grade 1">Grade 1</option>
+        <option value="Grade 2">Grade 2</option>
+        <option value="Grade 3">Grade 3</option>
+        <option value="Grade 4">Grade 4</option>
+        <option value="Grade 5">Grade 5</option>
+        <option value="Grade 6">Grade 6</option>
+        <option value="Grade 7">Grade 7</option>
+        <option value="Grade 8">Grade 8</option>
+        <option value="Grade 9">Grade 9</option>
+      </select>
+      <textarea name="message" placeholder="Additional Notes (Optional)" rows="4"></textarea>
+      <button type="submit">Submit Application</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Kenyatta Road, Juja Sub-county, Kiambu County</p>
+    <p>📞 Phone: +254 759 333 234</p>
+    <p>✉️ Email: info@ackvalleyviewschool.sc.ke</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ACK Valley View School. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
